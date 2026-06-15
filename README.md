@@ -1,6 +1,20 @@
-# claude-investigate-repo
+# claude-investigate-repo - archived
 
-A Claude Code skill that audits an unfamiliar third-party code repository for security problems, malicious code, supply-chain risk, and low-quality patterns — before you install, fork, or run it.
+> [!IMPORTANT]
+> **Moved to the skills collection:** [`zcaceres/skills`](https://github.com/zcaceres/skills)
+>
+> New home: [`skills/investigate-repo`](https://github.com/zcaceres/skills/tree/main/skills/investigate-repo)
+
+This standalone repo is archived. The `investigate-repo` skill now lives in the
+central skills collection.
+
+## Install from the new home
+
+```sh
+npx skills add zcaceres/skills -s investigate-repo -g
+```
+
+Use `/investigate-repo [repo-url-or-path]` after installing.
 
 ## What it does
 
@@ -22,16 +36,7 @@ Given a GitHub URL (or other git repo URL), the skill:
 
 It never installs, builds, or executes anything from the target repo. Static analysis only.
 
-## Install
-
-The skill is loaded by Claude Code from `~/.claude/skills/<skill-name>/`. To install:
-
-```bash
-git clone https://github.com/<you>/claude-investigate-repo.git ~/claude-investigate-repo
-ln -s ~/claude-investigate-repo ~/.claude/skills/investigate-repo
-```
-
-Then restart Claude Code. Trigger it with phrases like:
+Trigger it with phrases like:
 
 - "investigate this repo: <url>"
 - "is this repo safe?"
